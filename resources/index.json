@@ -387,6 +387,11 @@
         "prefix": "FIX/CORE-TOO-OLD"
       },
       {
+        "branch": "fix/core-too-old-on-development",
+        "directory": "Slimefun5/SMG/fix/core-too-old-on-development",
+        "prefix": "FIX/CORE-TOO-OLD-ON-DEVELOPMENT"
+      },
+      {
         "branch": "fix/generator-rate",
         "directory": "Slimefun5/SMG/fix/generator-rate",
         "prefix": "FIX/GENERATOR-RATE"
