@@ -115,6 +115,11 @@
         "branch": "development",
         "directory": "Slimefun5/FluffyMachines/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/FluffyMachines/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
       }
     ]
   },
@@ -149,6 +154,11 @@
         "branch": "development",
         "directory": "Slimefun5/Galactifun/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/Galactifun/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
       }
     ]
   },
@@ -217,6 +227,11 @@
         "branch": "development",
         "directory": "Slimefun5/LiteXpansion/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/LiteXpansion/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
       }
     ]
   },
@@ -285,6 +300,11 @@
         "branch": "development",
         "directory": "Slimefun5/SMG/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/configurable-rates",
+        "directory": "Slimefun5/SMG/feature/configurable-rates",
+        "prefix": "FEATURE/CONFIGURABLE-RATES"
       }
     ]
   },
@@ -319,6 +339,11 @@
         "branch": "development",
         "directory": "Slimefun5/SimpleUtils/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/SimpleUtils/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
       }
     ]
   },
@@ -353,6 +378,31 @@
         "branch": "development",
         "directory": "Slimefun5/Slimefun5/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/generated-readme",
+        "directory": "Slimefun5/Slimefun5/feature/generated-readme",
+        "prefix": "FEATURE/GENERATED-README"
+      },
+      {
+        "branch": "feature/recipe-craft-fixes",
+        "directory": "Slimefun5/Slimefun5/feature/recipe-craft-fixes",
+        "prefix": "FEATURE/RECIPE-CRAFT-FIXES"
+      },
+      {
+        "branch": "feature/zh-tw-wording",
+        "directory": "Slimefun5/Slimefun5/feature/zh-tw-wording",
+        "prefix": "FEATURE/ZH-TW-WORDING"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/Slimefun5/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
+      },
+      {
+        "branch": "fix/live-text-in-guide",
+        "directory": "Slimefun5/Slimefun5/fix/live-text-in-guide",
+        "prefix": "FIX/LIVE-TEXT-IN-GUIDE"
       }
     ]
   },
@@ -416,6 +466,11 @@
         "branch": "development",
         "directory": "Slimefun5/Supreme/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/Supreme/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
       }
     ]
   }
