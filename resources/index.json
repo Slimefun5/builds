@@ -30,6 +30,11 @@
         "branch": "development",
         "directory": "Slimefun5/ChestTerminal/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/ChestTerminal/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -47,6 +52,16 @@
         "branch": "development",
         "directory": "Slimefun5/DynaTech/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/DynaTech/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
+        "branch": "fix/enchanted-machine-core",
+        "directory": "Slimefun5/DynaTech/fix/enchanted-machine-core",
+        "prefix": "FIX/ENCHANTED-MACHINE-CORE"
       }
     ]
   },
@@ -64,6 +79,11 @@
         "branch": "development",
         "directory": "Slimefun5/ExoticGarden/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/ExoticGarden/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -81,6 +101,11 @@
         "branch": "development",
         "directory": "Slimefun5/ExtraGear/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/ExtraGear/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -98,6 +123,11 @@
         "branch": "development",
         "directory": "Slimefun5/FastMachines/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/FastMachines/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -115,6 +145,11 @@
         "branch": "development",
         "directory": "Slimefun5/FluffyMachines/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/FluffyMachines/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       },
       {
         "branch": "fix/item-losses",
@@ -137,6 +172,11 @@
         "branch": "development",
         "directory": "Slimefun5/FoxyMachines/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/FoxyMachines/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -154,6 +194,11 @@
         "branch": "development",
         "directory": "Slimefun5/Galactifun/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/Galactifun/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       },
       {
         "branch": "fix/item-losses",
@@ -176,6 +221,11 @@
         "branch": "development",
         "directory": "Slimefun5/GeneticChickengineering/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/GeneticChickengineering/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -193,6 +243,11 @@
         "branch": "development",
         "directory": "Slimefun5/InfinityExpansion/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/InfinityExpansion/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -229,6 +284,11 @@
         "prefix": "EXP"
       },
       {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/LiteXpansion/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
         "branch": "fix/item-losses",
         "directory": "Slimefun5/LiteXpansion/fix/item-losses",
         "prefix": "FIX/ITEM-LOSSES"
@@ -249,6 +309,11 @@
         "branch": "development",
         "directory": "Slimefun5/LuckyBlocks/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/LuckyBlocks/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -266,6 +331,11 @@
         "branch": "development",
         "directory": "Slimefun5/MissileWarfare/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/MissileWarfare/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -283,6 +353,11 @@
         "branch": "development",
         "directory": "Slimefun5/Networks/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/Networks/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -305,6 +380,16 @@
         "branch": "feature/configurable-rates",
         "directory": "Slimefun5/SMG/feature/configurable-rates",
         "prefix": "FEATURE/CONFIGURABLE-RATES"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SMG/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
+        "branch": "fix/generator-rate",
+        "directory": "Slimefun5/SMG/fix/generator-rate",
+        "prefix": "FIX/GENERATOR-RATE"
       }
     ]
   },
@@ -322,6 +407,11 @@
         "branch": "development",
         "directory": "Slimefun5/SensibleToolbox/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SensibleToolbox/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -339,6 +429,11 @@
         "branch": "development",
         "directory": "Slimefun5/SimpleUtils/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SimpleUtils/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       },
       {
         "branch": "fix/item-losses",
@@ -361,6 +456,11 @@
         "branch": "development",
         "directory": "Slimefun5/SlimeTinker/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SlimeTinker/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -385,6 +485,11 @@
         "prefix": "FEATURE/GENERATED-README"
       },
       {
+        "branch": "feature/next",
+        "directory": "Slimefun5/Slimefun5/feature/next",
+        "prefix": "FEATURE/NEXT"
+      },
+      {
         "branch": "feature/recipe-craft-fixes",
         "directory": "Slimefun5/Slimefun5/feature/recipe-craft-fixes",
         "prefix": "FEATURE/RECIPE-CRAFT-FIXES"
@@ -393,6 +498,11 @@
         "branch": "feature/zh-tw-wording",
         "directory": "Slimefun5/Slimefun5/feature/zh-tw-wording",
         "prefix": "FEATURE/ZH-TW-WORDING"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/Slimefun5/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       },
       {
         "branch": "fix/item-losses",
@@ -420,6 +530,11 @@
         "branch": "development",
         "directory": "Slimefun5/SlimefunAdvancements/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SlimefunAdvancements/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -449,6 +564,11 @@
         "branch": "development",
         "directory": "Slimefun5/SoulJars/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SoulJars/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       }
     ]
   },
@@ -466,6 +586,11 @@
         "branch": "development",
         "directory": "Slimefun5/Supreme/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/Supreme/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
       },
       {
         "branch": "fix/item-losses",
