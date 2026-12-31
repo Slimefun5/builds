@@ -38,6 +38,9 @@ jobs:
     - name: Installing dependencies
       run: npm install
 
+    - name: Name the commit author
+      uses: intisy/workflows/.github/actions/commit-author@main
+
     - name: Setting up git environment
       run: sh src/setup.sh
       env:
