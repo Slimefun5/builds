@@ -24,9 +24,13 @@ jobs:
       with:
         directory: 'resources'
 
+    - name: Name the commit author
+      uses: intisy/workflows/.github/actions/commit-author@main
+
     - name: Auto committing minified files
       uses: stefanzweifel/git-auto-commit-action@v4.16.0
       with: 
+        commit_author: ${{ env.GIT_AUTHOR_NAME }} <${{ env.GIT_AUTHOR_EMAIL }}>
         repository: 'resources'
         commit_message: "Automatically minified resources directory"
         branch: ${{ github.ref }}
