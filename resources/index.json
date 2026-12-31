@@ -1,1 +1,622 @@
-{}
+{
+  "Slimefun5/AdvancementAPI": {
+    "owner": "Slimefun5",
+    "repository": "AdvancementAPI",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/AdvancementAPI/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/AdvancementAPI/development",
+        "prefix": "EXP"
+      }
+    ]
+  },
+  "Slimefun5/ChestTerminal": {
+    "owner": "Slimefun5",
+    "repository": "ChestTerminal",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/ChestTerminal/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/ChestTerminal/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/ChestTerminal/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/DynaTech": {
+    "owner": "Slimefun5",
+    "repository": "DynaTech",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/DynaTech/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/DynaTech/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/DynaTech/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
+        "branch": "fix/enchanted-machine-core",
+        "directory": "Slimefun5/DynaTech/fix/enchanted-machine-core",
+        "prefix": "FIX/ENCHANTED-MACHINE-CORE"
+      }
+    ]
+  },
+  "Slimefun5/ExoticGarden": {
+    "owner": "Slimefun5",
+    "repository": "ExoticGarden",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/ExoticGarden/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/ExoticGarden/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/ExoticGarden/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/ExtraGear": {
+    "owner": "Slimefun5",
+    "repository": "ExtraGear",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/ExtraGear/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/ExtraGear/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/ExtraGear/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/FastMachines": {
+    "owner": "Slimefun5",
+    "repository": "FastMachines",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/FastMachines/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/FastMachines/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/FastMachines/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/FluffyMachines": {
+    "owner": "Slimefun5",
+    "repository": "FluffyMachines",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/FluffyMachines/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/FluffyMachines/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/FluffyMachines/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/FluffyMachines/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
+      }
+    ]
+  },
+  "Slimefun5/FoxyMachines": {
+    "owner": "Slimefun5",
+    "repository": "FoxyMachines",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/FoxyMachines/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/FoxyMachines/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/FoxyMachines/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/Galactifun": {
+    "owner": "Slimefun5",
+    "repository": "Galactifun",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/Galactifun/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/Galactifun/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/Galactifun/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/Galactifun/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
+      }
+    ]
+  },
+  "Slimefun5/GeneticChickengineering": {
+    "owner": "Slimefun5",
+    "repository": "GeneticChickengineering",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/GeneticChickengineering/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/GeneticChickengineering/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/GeneticChickengineering/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/InfinityExpansion": {
+    "owner": "Slimefun5",
+    "repository": "InfinityExpansion",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/InfinityExpansion/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/InfinityExpansion/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/InfinityExpansion/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/InfinityLib": {
+    "owner": "Slimefun5",
+    "repository": "InfinityLib",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/InfinityLib/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/InfinityLib/development",
+        "prefix": "EXP"
+      }
+    ]
+  },
+  "Slimefun5/LiteXpansion": {
+    "owner": "Slimefun5",
+    "repository": "LiteXpansion",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/LiteXpansion/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/LiteXpansion/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/LiteXpansion/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/LiteXpansion/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
+      }
+    ]
+  },
+  "Slimefun5/LuckyBlocks": {
+    "owner": "Slimefun5",
+    "repository": "LuckyBlocks",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/LuckyBlocks/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/LuckyBlocks/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/LuckyBlocks/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/MissileWarfare": {
+    "owner": "Slimefun5",
+    "repository": "MissileWarfare",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/MissileWarfare/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/MissileWarfare/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/MissileWarfare/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/Networks": {
+    "owner": "Slimefun5",
+    "repository": "Networks",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/Networks/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/Networks/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/Networks/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/SMG": {
+    "owner": "Slimefun5",
+    "repository": "SMG",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/SMG/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/SMG/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "feature/configurable-rates",
+        "directory": "Slimefun5/SMG/feature/configurable-rates",
+        "prefix": "FEATURE/CONFIGURABLE-RATES"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SMG/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
+        "branch": "fix/core-too-old-on-development",
+        "directory": "Slimefun5/SMG/fix/core-too-old-on-development",
+        "prefix": "FIX/CORE-TOO-OLD-ON-DEVELOPMENT"
+      },
+      {
+        "branch": "fix/generator-rate",
+        "directory": "Slimefun5/SMG/fix/generator-rate",
+        "prefix": "FIX/GENERATOR-RATE"
+      }
+    ]
+  },
+  "Slimefun5/SensibleToolbox": {
+    "owner": "Slimefun5",
+    "repository": "SensibleToolbox",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/SensibleToolbox/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/SensibleToolbox/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SensibleToolbox/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/SimpleUtils": {
+    "owner": "Slimefun5",
+    "repository": "SimpleUtils",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/SimpleUtils/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/SimpleUtils/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SimpleUtils/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/SimpleUtils/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
+      }
+    ]
+  },
+  "Slimefun5/SlimeTinker": {
+    "owner": "Slimefun5",
+    "repository": "SlimeTinker",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/SlimeTinker/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/SlimeTinker/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SlimeTinker/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/Slimefun5": {
+    "owner": "Slimefun5",
+    "repository": "Slimefun5",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/Slimefun5/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/Slimefun5/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "feature/commit-author",
+        "directory": "Slimefun5/Slimefun5/feature/commit-author",
+        "prefix": "FEATURE/COMMIT-AUTHOR"
+      },
+      {
+        "branch": "feature/generated-readme",
+        "directory": "Slimefun5/Slimefun5/feature/generated-readme",
+        "prefix": "FEATURE/GENERATED-README"
+      },
+      {
+        "branch": "feature/next",
+        "directory": "Slimefun5/Slimefun5/feature/next",
+        "prefix": "FEATURE/NEXT"
+      },
+      {
+        "branch": "feature/recipe-craft-fixes",
+        "directory": "Slimefun5/Slimefun5/feature/recipe-craft-fixes",
+        "prefix": "FEATURE/RECIPE-CRAFT-FIXES"
+      },
+      {
+        "branch": "feature/vault-research",
+        "directory": "Slimefun5/Slimefun5/feature/vault-research",
+        "prefix": "FEATURE/VAULT-RESEARCH"
+      },
+      {
+        "branch": "feature/zh-tw-wording",
+        "directory": "Slimefun5/Slimefun5/feature/zh-tw-wording",
+        "prefix": "FEATURE/ZH-TW-WORDING"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/Slimefun5/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/Slimefun5/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
+      },
+      {
+        "branch": "fix/live-text-in-guide",
+        "directory": "Slimefun5/Slimefun5/fix/live-text-in-guide",
+        "prefix": "FIX/LIVE-TEXT-IN-GUIDE"
+      },
+      {
+        "branch": "fix/research-saving",
+        "directory": "Slimefun5/Slimefun5/fix/research-saving",
+        "prefix": "FIX/RESEARCH-SAVING"
+      }
+    ]
+  },
+  "Slimefun5/SlimefunAdvancements": {
+    "owner": "Slimefun5",
+    "repository": "SlimefunAdvancements",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/SlimefunAdvancements/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/SlimefunAdvancements/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SlimefunAdvancements/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/SlimefunMetrics": {
+    "owner": "Slimefun5",
+    "repository": "SlimefunMetrics",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/SlimefunMetrics/main",
+        "prefix": "STABLE"
+      }
+    ]
+  },
+  "Slimefun5/SoulJars": {
+    "owner": "Slimefun5",
+    "repository": "SoulJars",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/SoulJars/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/SoulJars/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/SoulJars/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      }
+    ]
+  },
+  "Slimefun5/Supreme": {
+    "owner": "Slimefun5",
+    "repository": "Supreme",
+    "abandoned": false,
+    "branches": [
+      {
+        "branch": "main",
+        "directory": "Slimefun5/Supreme/main",
+        "prefix": "STABLE"
+      },
+      {
+        "branch": "development",
+        "directory": "Slimefun5/Supreme/development",
+        "prefix": "EXP"
+      },
+      {
+        "branch": "fix/core-too-old",
+        "directory": "Slimefun5/Supreme/fix/core-too-old",
+        "prefix": "FIX/CORE-TOO-OLD"
+      },
+      {
+        "branch": "fix/item-losses",
+        "directory": "Slimefun5/Supreme/fix/item-losses",
+        "prefix": "FIX/ITEM-LOSSES"
+      }
+    ]
+  }
+}
