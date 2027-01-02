@@ -13,6 +13,11 @@
         "branch": "development",
         "directory": "Slimefun5/AdvancementAPI/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/AdvancementAPI/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       }
     ]
   },
@@ -30,6 +35,11 @@
         "branch": "development",
         "directory": "Slimefun5/ChestTerminal/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/ChestTerminal/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -52,6 +62,11 @@
         "branch": "development",
         "directory": "Slimefun5/DynaTech/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/DynaTech/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -81,6 +96,11 @@
         "prefix": "EXP"
       },
       {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/ExoticGarden/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
+      },
+      {
         "branch": "fix/core-too-old",
         "directory": "Slimefun5/ExoticGarden/fix/core-too-old",
         "prefix": "FIX/CORE-TOO-OLD"
@@ -101,6 +121,11 @@
         "branch": "development",
         "directory": "Slimefun5/ExtraGear/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/ExtraGear/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -125,6 +150,11 @@
         "prefix": "EXP"
       },
       {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/FastMachines/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
+      },
+      {
         "branch": "fix/core-too-old",
         "directory": "Slimefun5/FastMachines/fix/core-too-old",
         "prefix": "FIX/CORE-TOO-OLD"
@@ -145,6 +175,11 @@
         "branch": "development",
         "directory": "Slimefun5/FluffyMachines/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/FluffyMachines/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -174,6 +209,11 @@
         "prefix": "EXP"
       },
       {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/FoxyMachines/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
+      },
+      {
         "branch": "fix/core-too-old",
         "directory": "Slimefun5/FoxyMachines/fix/core-too-old",
         "prefix": "FIX/CORE-TOO-OLD"
@@ -194,6 +234,11 @@
         "branch": "development",
         "directory": "Slimefun5/Galactifun/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/Galactifun/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -223,6 +268,11 @@
         "prefix": "EXP"
       },
       {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/GeneticChickengineering/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
+      },
+      {
         "branch": "fix/core-too-old",
         "directory": "Slimefun5/GeneticChickengineering/fix/core-too-old",
         "prefix": "FIX/CORE-TOO-OLD"
@@ -245,6 +295,11 @@
         "prefix": "EXP"
       },
       {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/InfinityExpansion/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
+      },
+      {
         "branch": "fix/core-too-old",
         "directory": "Slimefun5/InfinityExpansion/fix/core-too-old",
         "prefix": "FIX/CORE-TOO-OLD"
@@ -265,6 +320,11 @@
         "branch": "development",
         "directory": "Slimefun5/InfinityLib/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/InfinityLib/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       }
     ]
   },
@@ -282,6 +342,11 @@
         "branch": "development",
         "directory": "Slimefun5/LiteXpansion/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/LiteXpansion/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -311,6 +376,11 @@
         "prefix": "EXP"
       },
       {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/LuckyBlocks/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
+      },
+      {
         "branch": "fix/core-too-old",
         "directory": "Slimefun5/LuckyBlocks/fix/core-too-old",
         "prefix": "FIX/CORE-TOO-OLD"
@@ -333,6 +403,11 @@
         "prefix": "EXP"
       },
       {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/MissileWarfare/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
+      },
+      {
         "branch": "fix/core-too-old",
         "directory": "Slimefun5/MissileWarfare/fix/core-too-old",
         "prefix": "FIX/CORE-TOO-OLD"
@@ -353,6 +428,11 @@
         "branch": "development",
         "directory": "Slimefun5/Networks/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/Networks/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -380,6 +460,11 @@
         "branch": "feature/configurable-rates",
         "directory": "Slimefun5/SMG/feature/configurable-rates",
         "prefix": "FEATURE/CONFIGURABLE-RATES"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/SMG/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -414,6 +499,11 @@
         "prefix": "EXP"
       },
       {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/SensibleToolbox/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
+      },
+      {
         "branch": "fix/core-too-old",
         "directory": "Slimefun5/SensibleToolbox/fix/core-too-old",
         "prefix": "FIX/CORE-TOO-OLD"
@@ -434,6 +524,11 @@
         "branch": "development",
         "directory": "Slimefun5/SimpleUtils/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/SimpleUtils/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -461,6 +556,11 @@
         "branch": "development",
         "directory": "Slimefun5/SlimeTinker/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/SlimeTinker/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -493,6 +593,11 @@
         "branch": "feature/generated-readme",
         "directory": "Slimefun5/Slimefun5/feature/generated-readme",
         "prefix": "FEATURE/GENERATED-README"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/Slimefun5/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "feature/next",
@@ -552,6 +657,11 @@
         "prefix": "EXP"
       },
       {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/SlimefunAdvancements/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
+      },
+      {
         "branch": "fix/core-too-old",
         "directory": "Slimefun5/SlimefunAdvancements/fix/core-too-old",
         "prefix": "FIX/CORE-TOO-OLD"
@@ -567,6 +677,11 @@
         "branch": "main",
         "directory": "Slimefun5/SlimefunMetrics/main",
         "prefix": "STABLE"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/SlimefunMetrics/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       }
     ]
   },
@@ -584,6 +699,11 @@
         "branch": "development",
         "directory": "Slimefun5/SoulJars/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/SoulJars/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
@@ -606,6 +726,11 @@
         "branch": "development",
         "directory": "Slimefun5/Supreme/development",
         "prefix": "EXP"
+      },
+      {
+        "branch": "feature/naula-ci",
+        "directory": "Slimefun5/Supreme/feature/naula-ci",
+        "prefix": "FEATURE/NAULA-CI"
       },
       {
         "branch": "fix/core-too-old",
